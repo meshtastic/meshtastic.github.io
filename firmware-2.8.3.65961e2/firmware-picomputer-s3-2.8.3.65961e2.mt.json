@@ -1,0 +1,90 @@
+{
+  "version": "2.8.3.65961e2",
+  "build_epoch": 1795910400,
+  "platformioTarget": "picomputer-s3",
+  "mcu": "esp32s3",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-picomputer-s3-2.8.3.65961e2.elf",
+      "md5": "4e9d9a2776e36244615129de27acb3cc",
+      "bytes": 50535396
+    },
+    {
+      "name": "firmware-picomputer-s3-2.8.3.65961e2.bin",
+      "md5": "77302c0eff7450973d8a500ab1568e84",
+      "bytes": 2369152,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-picomputer-s3-2.8.3.65961e2.factory.bin",
+      "md5": "1198b7bf85616b4ca0861475503fe5fc",
+      "bytes": 2434688
+    },
+    {
+      "name": "littlefs-picomputer-s3-2.8.3.65961e2.bin",
+      "md5": "666dc3c2a93076827fdef2e61b92a87e",
+      "bytes": 1572864,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32s3-ota.bin",
+      "md5": "497d3108c038f8a6b5f4e234a1156c8a",
+      "bytes": 636544,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 99552,
+  "flash_bytes": 2393971,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x9000",
+      "size": "0x5000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0xe000",
+      "size": "0x2000",
+      "flags": ""
+    },
+    {
+      "name": "app0",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x10000",
+      "size": "0x5C0000",
+      "flags": ""
+    },
+    {
+      "name": "flashApp",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x5D0000",
+      "size": "0x0A0000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0x670000",
+      "size": "0x180000",
+      "flags": null
+    }
+  ],
+  "hwModel": 52,
+  "hwModelSlug": "PICOMPUTER_S3",
+  "architecture": "esp32-s3",
+  "activelySupported": true,
+  "displayName": "Pi Computer S3",
+  "supportLevel": 3,
+  "partitionScheme": "8MB"
+}

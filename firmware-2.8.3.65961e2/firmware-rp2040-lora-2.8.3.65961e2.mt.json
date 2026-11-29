@@ -1,0 +1,39 @@
+{
+  "version": "2.8.3.65961e2",
+  "build_epoch": 1795910400,
+  "platformioTarget": "rp2040-lora",
+  "mcu": "rp2040",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-rp2040-lora-2.8.3.65961e2.elf",
+      "md5": "587036621ca18e357ea05f6d8ca5829d",
+      "bytes": 2762208
+    },
+    {
+      "name": "firmware-rp2040-lora-2.8.3.65961e2.bin",
+      "md5": "a8971e3911e8c591348df9c446ee9fc6",
+      "bytes": 779064,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-rp2040-lora-2.8.3.65961e2.uf2",
+      "md5": "f3b085a78d0c2414f5e8c5200cc532bb",
+      "bytes": 1558528
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 81424,
+  "flash_bytes": 961608,
+  "hwModel": 30,
+  "hwModelSlug": "RP2040_LORA",
+  "architecture": "rp2040",
+  "activelySupported": true,
+  "displayName": "RP2040 LoRa",
+  "supportLevel": 2,
+  "tags": [
+    "Waveshare"
+  ],
+  "requiresDfu": true
+}

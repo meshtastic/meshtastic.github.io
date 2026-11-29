@@ -1,0 +1,46 @@
+{
+  "version": "2.8.3.65961e2",
+  "build_epoch": 1795910400,
+  "platformioTarget": "heltec-mesh-solar",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-heltec-mesh-solar-2.8.3.65961e2.elf",
+      "md5": "16b767f15d5f2c3bc9c31e103c01811a",
+      "bytes": 1210048
+    },
+    {
+      "name": "firmware-heltec-mesh-solar-2.8.3.65961e2.hex",
+      "md5": "5019e9fd5adcb8842ae13b3a985b6ee9",
+      "bytes": 2085551
+    },
+    {
+      "name": "firmware-heltec-mesh-solar-2.8.3.65961e2.uf2",
+      "md5": "5781fd84a7443d7877931289493c8606",
+      "bytes": 1483264
+    },
+    {
+      "name": "firmware-heltec-mesh-solar-2.8.3.65961e2-ota.zip",
+      "md5": "11be6ae84607da0fb848a8f1216a8312",
+      "bytes": 742434
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 105552,
+  "flash_bytes": 741440,
+  "hwModel": 108,
+  "hwModelSlug": "HELTEC_MESH_SOLAR",
+  "architecture": "nrf52840",
+  "activelySupported": false,
+  "displayName": "Heltec MeshSolar",
+  "supportLevel": 1,
+  "images": [
+    "heltec-mesh-solar.svg"
+  ],
+  "tags": [
+    "Heltec"
+  ],
+  "requiresDfu": true
+}
