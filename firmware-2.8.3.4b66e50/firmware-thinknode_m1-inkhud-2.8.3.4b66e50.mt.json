@@ -1,0 +1,37 @@
+{
+  "version": "2.8.3.4b66e50",
+  "build_epoch": 1795910400,
+  "platformioTarget": "thinknode_m1-inkhud",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-thinknode_m1-inkhud-2.8.3.4b66e50.elf",
+      "md5": "e6f4150f286410640bc24e4e61671acf",
+      "bytes": 1160080
+    },
+    {
+      "name": "firmware-thinknode_m1-inkhud-2.8.3.4b66e50.hex",
+      "md5": "241d2eb1c8b6a08ef98bd0c2ddbb7a58",
+      "bytes": 2012545
+    },
+    {
+      "name": "firmware-thinknode_m1-inkhud-2.8.3.4b66e50.uf2",
+      "md5": "87e1067cd9231b121acac35bdcc1ab35",
+      "bytes": 1431040
+    },
+    {
+      "name": "firmware-thinknode_m1-inkhud-2.8.3.4b66e50-ota.zip",
+      "md5": "1024317271fcb2f1e55796e9f45cea21",
+      "bytes": 716487
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": true,
+  "ram_bytes": 77240,
+  "flash_bytes": 715480,
+  "architecture": "nrf52840",
+  "requiresDfu": true,
+  "displayName": "thinknode_m1-inkhud",
+  "activelySupported": false
+}

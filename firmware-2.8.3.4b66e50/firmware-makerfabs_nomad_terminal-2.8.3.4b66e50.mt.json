@@ -1,0 +1,102 @@
+{
+  "version": "2.8.3.4b66e50",
+  "build_epoch": 1795910400,
+  "platformioTarget": "makerfabs_nomad_terminal",
+  "mcu": "esp32s3",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-makerfabs_nomad_terminal-2.8.3.4b66e50.elf",
+      "md5": "b6e5da50c2958a7ae911f278fbe6364b",
+      "bytes": 50726836
+    },
+    {
+      "name": "firmware-makerfabs_nomad_terminal-2.8.3.4b66e50.bin",
+      "md5": "a1a8566a1be3d30b4b4115099c8a4efa",
+      "bytes": 2409568,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-makerfabs_nomad_terminal-2.8.3.4b66e50.factory.bin",
+      "md5": "fbc3b0af5bab51c230065b9a64a08272",
+      "bytes": 2475104
+    },
+    {
+      "name": "littlefs-makerfabs_nomad_terminal-2.8.3.4b66e50.bin",
+      "md5": "94c93f0fca1d3c19b27dc19ce2a35068",
+      "bytes": 3538944,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32s3-ota.bin",
+      "md5": "497d3108c038f8a6b5f4e234a1156c8a",
+      "bytes": 636544,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 100432,
+  "flash_bytes": 2434383,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x9000",
+      "size": "0x5000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0xe000",
+      "size": "0x2000",
+      "flags": ""
+    },
+    {
+      "name": "app0",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x10000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "app1",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x650000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0xc90000",
+      "size": "0x360000",
+      "flags": ""
+    },
+    {
+      "name": "coredump",
+      "type": "data",
+      "subtype": "coredump",
+      "offset": "0xFF0000",
+      "size": "0x10000",
+      "flags": ""
+    }
+  ],
+  "hwModel": 149,
+  "hwModelSlug": "MAKERFABS_NOMAD_TERMINAL",
+  "architecture": "esp32-s3",
+  "activelySupported": true,
+  "displayName": "Makerfabs Nomad Terminal",
+  "supportLevel": 2,
+  "tags": [
+    "Makerfabs"
+  ],
+  "requiresDfu": false,
+  "partitionScheme": "16MB"
+}

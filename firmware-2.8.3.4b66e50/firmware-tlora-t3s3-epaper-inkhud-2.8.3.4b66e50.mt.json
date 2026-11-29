@@ -1,0 +1,86 @@
+{
+  "version": "2.8.3.4b66e50",
+  "build_epoch": 1795910400,
+  "platformioTarget": "tlora-t3s3-epaper-inkhud",
+  "mcu": "esp32s3",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-tlora-t3s3-epaper-inkhud-2.8.3.4b66e50.elf",
+      "md5": "503ae3f3767d4e199f8dc97d71f152c4",
+      "bytes": 51153268
+    },
+    {
+      "name": "firmware-tlora-t3s3-epaper-inkhud-2.8.3.4b66e50.bin",
+      "md5": "12eb1dbcab47a5857fddd4fa9d518222",
+      "bytes": 2132352,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-tlora-t3s3-epaper-inkhud-2.8.3.4b66e50.factory.bin",
+      "md5": "c898142dfee4d11cd241dd7978686677",
+      "bytes": 2197888
+    },
+    {
+      "name": "littlefs-tlora-t3s3-epaper-inkhud-2.8.3.4b66e50.bin",
+      "md5": "a8c079aad49dfb3b4c66d4b38e7e341a",
+      "bytes": 786432,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32s3-ota.bin",
+      "md5": "497d3108c038f8a6b5f4e234a1156c8a",
+      "bytes": 636544,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": true,
+  "ram_bytes": 97816,
+  "flash_bytes": 2157175,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x009000",
+      "size": "0x005000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0x00e000",
+      "size": "0x002000",
+      "flags": ""
+    },
+    {
+      "name": "app",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x010000",
+      "size": "0x290000",
+      "flags": ""
+    },
+    {
+      "name": "flashApp",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x2A0000",
+      "size": "0x0A0000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0x340000",
+      "size": "0x0C0000",
+      "flags": ""
+    }
+  ],
+  "architecture": "esp32-s3",
+  "displayName": "tlora-t3s3-epaper-inkhud",
+  "activelySupported": false
+}

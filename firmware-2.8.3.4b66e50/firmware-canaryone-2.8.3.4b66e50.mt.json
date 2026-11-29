@@ -1,0 +1,43 @@
+{
+  "version": "2.8.3.4b66e50",
+  "build_epoch": 1795910400,
+  "platformioTarget": "canaryone",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-canaryone-2.8.3.4b66e50.elf",
+      "md5": "0f3941dda956b1a14ffdb1843a297a81",
+      "bytes": 1193604
+    },
+    {
+      "name": "firmware-canaryone-2.8.3.4b66e50.hex",
+      "md5": "c70485a6d8c479f372eced7a90ca0a68",
+      "bytes": 2060155
+    },
+    {
+      "name": "firmware-canaryone-2.8.3.4b66e50.uf2",
+      "md5": "58d5a416f6628369887541b8a4110d54",
+      "bytes": 1464832
+    },
+    {
+      "name": "firmware-canaryone-2.8.3.4b66e50-ota.zip",
+      "md5": "f7e1274a15cb23edfca2ed3d57376957",
+      "bytes": 733355
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 88160,
+  "flash_bytes": 732408,
+  "hwModel": 29,
+  "hwModelSlug": "CANARYONE",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "Canary One",
+  "supportLevel": 3,
+  "tags": [
+    "Canary"
+  ],
+  "requiresDfu": true
+}

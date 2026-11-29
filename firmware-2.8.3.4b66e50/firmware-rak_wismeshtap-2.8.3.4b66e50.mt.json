@@ -1,0 +1,46 @@
+{
+  "version": "2.8.3.4b66e50",
+  "build_epoch": 1795910400,
+  "platformioTarget": "rak_wismeshtap",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-rak_wismeshtap-2.8.3.4b66e50.elf",
+      "md5": "bd29194622b0ecc3508cea1afaabf396",
+      "bytes": 1212416
+    },
+    {
+      "name": "firmware-rak_wismeshtap-2.8.3.4b66e50.hex",
+      "md5": "073a6430a7e100f568d021e2b7d5cab8",
+      "bytes": 2115672
+    },
+    {
+      "name": "firmware-rak_wismeshtap-2.8.3.4b66e50.uf2",
+      "md5": "dd6a57ea6d61fb54743f7e829c6fd0a7",
+      "bytes": 1504768
+    },
+    {
+      "name": "firmware-rak_wismeshtap-2.8.3.4b66e50-ota.zip",
+      "md5": "850f39cbc7a0ae86153d1dfc5a3f9306",
+      "bytes": 753129
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 97192,
+  "flash_bytes": 752152,
+  "hwModel": 84,
+  "hwModelSlug": "WISMESH_TAP",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "RAK WisMesh Tap",
+  "supportLevel": 1,
+  "images": [
+    "rak-wismeshtap.svg"
+  ],
+  "tags": [
+    "RAK"
+  ],
+  "requiresDfu": true
+}

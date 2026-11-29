@@ -1,0 +1,86 @@
+{
+  "version": "2.8.3.4b66e50",
+  "build_epoch": 1795910400,
+  "platformioTarget": "thinknode_m7",
+  "mcu": "esp32s3",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-thinknode_m7-2.8.3.4b66e50.elf",
+      "md5": "d8681f9313aaa3560e6a52c7fc8575e1",
+      "bytes": 43869468
+    },
+    {
+      "name": "firmware-thinknode_m7-2.8.3.4b66e50.bin",
+      "md5": "1c4ccf06cd9ae324241eeab02b180553",
+      "bytes": 2378560,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-thinknode_m7-2.8.3.4b66e50.factory.bin",
+      "md5": "e13690f6e3bae76c44efb40bccd8615f",
+      "bytes": 2444096
+    },
+    {
+      "name": "littlefs-thinknode_m7-2.8.3.4b66e50.bin",
+      "md5": "91bf936b267d19bc66a497b2ecf711ed",
+      "bytes": 1572864,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32s3-ota.bin",
+      "md5": "497d3108c038f8a6b5f4e234a1156c8a",
+      "bytes": 636544,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 88496,
+  "flash_bytes": 2403375,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x9000",
+      "size": "0x5000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0xe000",
+      "size": "0x2000",
+      "flags": ""
+    },
+    {
+      "name": "app0",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x10000",
+      "size": "0x5C0000",
+      "flags": ""
+    },
+    {
+      "name": "flashApp",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x5D0000",
+      "size": "0x0A0000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0x670000",
+      "size": "0x180000",
+      "flags": null
+    }
+  ],
+  "architecture": "esp32-s3",
+  "displayName": "thinknode_m7",
+  "activelySupported": false
+}

@@ -1,0 +1,43 @@
+{
+  "version": "2.8.3.4b66e50",
+  "build_epoch": 1795910400,
+  "platformioTarget": "nodara",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-nodara-2.8.3.4b66e50.elf",
+      "md5": "b6a24688f67026e86f212db700e6a4e7",
+      "bytes": 1221036
+    },
+    {
+      "name": "firmware-nodara-2.8.3.4b66e50.hex",
+      "md5": "06957f4d38bed8f8b0cb356bc41c9e0d",
+      "bytes": 2113962
+    },
+    {
+      "name": "firmware-nodara-2.8.3.4b66e50.uf2",
+      "md5": "f9ac3b1d4f06fc054f1dfda7f67e1510",
+      "bytes": 1503232
+    },
+    {
+      "name": "firmware-nodara-2.8.3.4b66e50-ota.zip",
+      "md5": "29a246ed0d34fad6f2f9176aec761bcd",
+      "bytes": 752473
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 96408,
+  "flash_bytes": 751544,
+  "hwModel": 151,
+  "hwModelSlug": "NODARA",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "Nodara",
+  "supportLevel": 1,
+  "tags": [
+    "Nodara"
+  ],
+  "requiresDfu": true
+}

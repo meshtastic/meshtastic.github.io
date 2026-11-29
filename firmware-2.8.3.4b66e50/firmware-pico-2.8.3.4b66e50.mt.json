@@ -1,0 +1,43 @@
+{
+  "version": "2.8.3.4b66e50",
+  "build_epoch": 1795910400,
+  "platformioTarget": "pico",
+  "mcu": "rp2040",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-pico-2.8.3.4b66e50.elf",
+      "md5": "a2e2cc224439ea3086118a5b4fbe2c67",
+      "bytes": 2765488
+    },
+    {
+      "name": "firmware-pico-2.8.3.4b66e50.bin",
+      "md5": "d00898e886e375ca356a9978cdc224c2",
+      "bytes": 779720,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-pico-2.8.3.4b66e50.uf2",
+      "md5": "c150c5532576b777ee9c03bb8bf5a325",
+      "bytes": 1559552
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 81428,
+  "flash_bytes": 962256,
+  "hwModel": 47,
+  "hwModelSlug": "RPI_PICO",
+  "architecture": "rp2040",
+  "activelySupported": true,
+  "displayName": "Raspberry Pi Pico",
+  "supportLevel": 3,
+  "images": [
+    "pico.svg"
+  ],
+  "tags": [
+    "RPi",
+    "DIY"
+  ],
+  "requiresDfu": true
+}

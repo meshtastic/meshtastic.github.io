@@ -1,0 +1,46 @@
+{
+  "version": "2.8.3.4b66e50",
+  "build_epoch": 1795910400,
+  "platformioTarget": "rak3401-1watt",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-rak3401-1watt-2.8.3.4b66e50.elf",
+      "md5": "32b0b07e8bffa302cf6e067ed2d5f151",
+      "bytes": 1200892
+    },
+    {
+      "name": "firmware-rak3401-1watt-2.8.3.4b66e50.hex",
+      "md5": "340c678fc08db26990806e895333d232",
+      "bytes": 2078666
+    },
+    {
+      "name": "firmware-rak3401-1watt-2.8.3.4b66e50.uf2",
+      "md5": "8f7964a60cbdc13b7b4bf7b953a9b351",
+      "bytes": 1478144
+    },
+    {
+      "name": "firmware-rak3401-1watt-2.8.3.4b66e50-ota.zip",
+      "md5": "e2f6b0e72fd9cde70bd44cb7cb3e76a8",
+      "bytes": 739963
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 97016,
+  "flash_bytes": 738992,
+  "hwModel": 117,
+  "hwModelSlug": "RAK3401",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "RAK3401 1W",
+  "supportLevel": 1,
+  "images": [
+    "rak3401.svg"
+  ],
+  "tags": [
+    "RAK"
+  ],
+  "requiresDfu": true
+}

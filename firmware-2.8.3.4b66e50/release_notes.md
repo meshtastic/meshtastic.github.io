@@ -1,0 +1,172 @@
+## 🚀 Enhancements
+
+- Add new device lilka variant by @258410 in https://github.com/meshtastic/firmware/pull/9131
+- Feat(radar): add radar minimap overlay to the Distance/Bearings frame by @egorsiniaev in https://github.com/meshtastic/firmware/pull/10224
+- Add support for InkHud on LilyGo t-Echo Plus by @flipperdolphin in https://github.com/meshtastic/firmware/pull/10564
+- Fixed pin state setup when SX126X_ANT_SW is defined by @AlexandrZloy in https://github.com/meshtastic/firmware/pull/10947
+- Extra repeats by @NomDeTom in https://github.com/meshtastic/firmware/pull/10962
+- Add MeshPager X2 support by @mverch67 in https://github.com/meshtastic/firmware/pull/11255
+- Feat(screen): stream the display framebuffer to local clients (DisplayFrame mirroring) by @jamesarich in https://github.com/meshtastic/firmware/pull/11681
+- Publish the Windows MSI to the nightly page and winget by @caveman99 in https://github.com/meshtastic/firmware/pull/11722
+- ESP32: don't strand LoRa packets across light sleep, and wake on SX128X_DIO1 by @NomDeTom in https://github.com/meshtastic/firmware/pull/11967
+- Fix Greek OLED_GR font and locale text width in BaseUI by @giannoug in https://github.com/meshtastic/firmware/pull/12000
+- Pin the RadioLib behaviour the firmware meets after a bump to master by @NomDeTom in https://github.com/meshtastic/firmware/pull/12040
+- Feat(station-g3): add software control for LNA via FEM interface by @tylerpieper in https://github.com/meshtastic/firmware/pull/12084
+- Leave TCXO powered during standby by @GUVWAF in https://github.com/meshtastic/firmware/pull/12119
+- Switch to C++20 everywhere by @vidplace7 in https://github.com/meshtastic/firmware/pull/12146
+- NRF52840: compute XEdDSA's R on the CC310; bump Crypto and nRFCrypto by @Kongduino in https://github.com/meshtastic/firmware/pull/12158
+- Meshnology W12: enable the L76K GNSS header by @klassie101 in https://github.com/meshtastic/firmware/pull/12161
+- RP2040/RP2350: stop forcing float scanf into the image by @michael-membrowse in https://github.com/meshtastic/firmware/pull/12177
+- CLIENT_BASE: fill in broadcasts for favorited neighbors instead of canceling by @curlysasha in https://github.com/meshtastic/firmware/pull/12180
+- InkHUD: add System Info and Ext. Notification config pages by @HarukiToreda in https://github.com/meshtastic/firmware/pull/12213
+- [hardware-support]  - Add MakerDiary Connect Kit nRF54L15 variant (LR1121 + WeAct 4.2" E-Ink) by @sussydevil in https://github.com/meshtastic/firmware/pull/12235
+- AdminModule: trust from == 0 only when the dispatcher reports a local origin by @jp-bennett in https://github.com/meshtastic/firmware/pull/12242
+- Fix(telemetry): drop failed BME280 reads instead of reporting them by @NomDeTom in https://github.com/meshtastic/firmware/pull/12244
+- Portduino: read environment telemetry from shell commands (Sensors:) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12276
+- Set ClientNotification.type on every firmware notification by @jp-bennett in https://github.com/meshtastic/firmware/pull/12280
+- Report the BLE address in DeviceMetadata.ble_address by @jp-bennett in https://github.com/meshtastic/firmware/pull/12281
+- Implement LoRaConfig.transparent_mode (dumb LoRa modem) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12283
+- Add T-Deck Pro InkHUD support and improve touch navigation by @HarukiToreda in https://github.com/meshtastic/firmware/pull/12285
+- NodeDB: hold environment satellites protobuf-encoded (~10 KB on nRF52) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12295
+- Meshtasticd: use a transparent-mode node as the radio by @jp-bennett in https://github.com/meshtastic/firmware/pull/12299
+- Portduino Sensors: add air quality types by @jp-bennett in https://github.com/meshtastic/firmware/pull/12305
+- AG3352 GPS update for ThinkNode M1 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12306
+- Radio: optional buffered SPI transfers on nRF52 and ESP32 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12310
+- Rak3401-lr2021: document RAK13702 pin mapping by @Kongduino in https://github.com/meshtastic/firmware/pull/12321
+- Add millisecond precision to log timestamps by @jp-bennett in https://github.com/meshtastic/firmware/pull/12323
+- GPS time: sub-second NMEA timing and PPS discipline by @jp-bennett in https://github.com/meshtastic/firmware/pull/12324
+- InkHUD: Step Counter by @HarukiToreda in https://github.com/meshtastic/firmware/pull/12326
+- Report the nRF52 bootloader version in DeviceMetadata by @jamesarich in https://github.com/meshtastic/firmware/pull/12329
+- Radio: keep per-packet CAD logging off the radio path by @jp-bennett in https://github.com/meshtastic/firmware/pull/12333
+- Radio: turn RadioLib SPI paranoid mode off, check SetTx status by @jp-bennett in https://github.com/meshtastic/firmware/pull/12334
+- FEM LNA: add AUTO mode, chosen from the noise floor by @jp-bennett in https://github.com/meshtastic/firmware/pull/12380
+- Generate the sensitive-field registry from field_metadata by @vidplace7 in https://github.com/meshtastic/firmware/pull/12382
+- InkHUD: CardKB support and L1 E-Ink fixes by @HarukiToreda in https://github.com/meshtastic/firmware/pull/12392
+- CLIENT_BASE: relay a favorite's directly heard packets early by @curlysasha in https://github.com/meshtastic/firmware/pull/12401
+- Tak geochats by @jp-bennett in https://github.com/meshtastic/firmware/pull/12411
+- ESP32: serve the PhoneAPI over a WebSocket at /api/v1/ws by @jamesarich in https://github.com/meshtastic/firmware/pull/12412
+- Portduino: serve the PhoneAPI over a WebSocket at /api/v1/ws by @jamesarich in https://github.com/meshtastic/firmware/pull/12413
+- Portduino: optional web server port without TLS by @jamesarich in https://github.com/meshtastic/firmware/pull/12414
+- Serial module: run on meshtasticd over a host tty by @jamesarich in https://github.com/meshtastic/firmware/pull/12432
+- Add Meshnology W15 firmware support by @thebentern in https://github.com/meshtastic/firmware/pull/12460
+- Use std::erase / std::erase_if for container erasure by @vidplace7 in https://github.com/meshtastic/firmware/pull/12466
+- Add MAX31865 (RAK12022 PT100) environment sensor by @Kongduino in https://github.com/meshtastic/firmware/pull/12467
+- LR2021: run on DC-DC through RadioLib's public regulator API by @jp-bennett in https://github.com/meshtastic/firmware/pull/12476
+- Portduino: add Lora.IgnoreRelayNodes to drop frames by relay byte by @NomDeTom in https://github.com/meshtastic/firmware/pull/12483
+- Add M5Stack SolarNode variant by @caveman99 in https://github.com/meshtastic/firmware/pull/12487
+- Relay a received packet with the ciphertext it arrived with by @jp-bennett in https://github.com/meshtastic/firmware/pull/12492
+- T-Deck Pro: one build for V1.0 and V1.1 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12494
+- ThinkNode M6: AG3352 GNSS firmware support by @mverch67 in https://github.com/meshtastic/firmware/pull/12501
+
+## 🐛 Bug fixes and maintenance
+
+- Stop logging cryptographic material and credentials by @Patrickschell609 in https://github.com/meshtastic/firmware/pull/10065
+- Remove errant variablereassignment in chatter2 keyboard by @vidplace7 in https://github.com/meshtastic/firmware/pull/11324
+- Fix(CannedMessage): keep listening after a relay ACK by @h3lix1 in https://github.com/meshtastic/firmware/pull/11479
+- Fix(traffic-management): NodeInfo direct responses behind a build flag, routers answer one hop out by @NomDeTom in https://github.com/meshtastic/firmware/pull/11769
+- Fix(power): apply adc_multiplier_override to the cached battery voltage by @lexfrei in https://github.com/meshtastic/firmware/pull/11910
+- Fix(tlora-pager): release the GNSS module from reset by @starlessoblivion in https://github.com/meshtastic/firmware/pull/11929
+- NRF52: run the post-link guards on every build and before upload by @NomDeTom in https://github.com/meshtastic/firmware/pull/11955
+- Fix(t-echo): stop the capacitive touch pad waking the node from System OFF by @terojaakko-sw in https://github.com/meshtastic/firmware/pull/11963
+- Sort release notes by the required PR label by @jamesarich in https://github.com/meshtastic/firmware/pull/11998
+- Send TAK tracker speed in cm/s instead of km/h by @jamesarich in https://github.com/meshtastic/firmware/pull/12012
+- Pin the CAD commands and LR20x0Interface's busy check against a… by @NomDeTom in https://github.com/meshtastic/firmware/pull/12036
+- Treat a fresh phone-provided position as a valid local GPS position by @Noworries23 in https://github.com/meshtastic/firmware/pull/12041
+- Fix(eth): bound the API keep-alive session so it cannot starve the main loop by @cvaldess in https://github.com/meshtastic/firmware/pull/12047
+- Fix(nrf54): keep the watchdog counting while the CPU sleeps by @cvaldess in https://github.com/meshtastic/firmware/pull/12049
+- Fix(nrf54l15dk): link the INA3221 and SHTxx drivers by @cvaldess in https://github.com/meshtastic/firmware/pull/12050
+- Fix(eth): bound EthernetClient::flush() so a dead peer cannot hang the node by @cvaldess in https://github.com/meshtastic/firmware/pull/12055
+- Fix(radio): don't read the empty channel table when clamping at boot by @NomDeTom in https://github.com/meshtastic/firmware/pull/12082
+- Fix(nrf54l15dk): declare the E22-900M30S so TX power accounts for its PA by @cvaldess in https://github.com/meshtastic/firmware/pull/12124
+- Stamp the implicit ack with the transport the own copy was heard on by @jamesarich in https://github.com/meshtastic/firmware/pull/12132
+- SX126x: compile the driver once instead of once per chip type by @michael-membrowse in https://github.com/meshtastic/firmware/pull/12178
+- Reject serial module pins that belong to the LoRa radio by @NomDeTom in https://github.com/meshtastic/firmware/pull/12195
+- Fix(power): honor led_heartbeat_disabled during ESP32 light sleep by @t-miura in https://github.com/meshtastic/firmware/pull/12207
+- Fix(t-echo-lite): swap GPS TX/RX pin definitions by @Joaquincuevas in https://github.com/meshtastic/firmware/pull/12212
+- Get nucleo_wl55jc building again by @jp-bennett in https://github.com/meshtastic/firmware/pull/12215
+- Answer refused requests and rate-limited phone sends with a NAK by @jamesarich in https://github.com/meshtastic/firmware/pull/12225
+- Enable button_gpio on variants without a fixed BUTTON_PIN by @LN4CY in https://github.com/meshtastic/firmware/pull/12230
+- Make MESHTASTIC_EXCLUDE_I2C build (CardKB, motion, MAX17048, SPI screens) by @obabin in https://github.com/meshtastic/firmware/pull/12231
+- Send device telemetry early on power-saving SENSOR nodes by @PizzaCaviar in https://github.com/meshtastic/firmware/pull/12236
+- Fix ThinkNode M6 Low-Battery Recovery by @mverch67 in https://github.com/meshtastic/firmware/pull/12241
+- Fix position seq_number being reset on each GPS update by @dg0tm in https://github.com/meshtastic/firmware/pull/12250
+- Fix(xmodem): abandon an interrupted receive when a new transfer starts by @Kongduino in https://github.com/meshtastic/firmware/pull/12254
+- Fix(cannedmessages): count the characters left against the editor's limit by @Kongduino in https://github.com/meshtastic/firmware/pull/12271
+- MeshBeacon: wait out the remaining interval after a reboot by @jamesarich in https://github.com/meshtastic/firmware/pull/12274
+- Fix(test): tune the modelled LR2021 before the interface suite sets its SF by @jp-bennett in https://github.com/meshtastic/firmware/pull/12284
+- Fix the t-impulse touch button by @jp-bennett in https://github.com/meshtastic/firmware/pull/12286
+- Unify input debug logging under INPUT_DEBUG by @jp-bennett in https://github.com/meshtastic/firmware/pull/12287
+- Fix(eink): show the on-screen keyboard at once and refresh it fast by @Kongduino in https://github.com/meshtastic/firmware/pull/12288
+- NodeDB: encode satellite maps in place when saving by @jp-bennett in https://github.com/meshtastic/firmware/pull/12293
+- NRF52, RP2xx0: readable assert resets (drain USB console, log context) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12294
+- Gate release uploads on manual runs, not the default branch by @jp-bennett in https://github.com/meshtastic/firmware/pull/12296
+- Fix(nrf52): leave Bluefruit alone after Bluefruit.begin() failed by @cvaldess in https://github.com/meshtastic/firmware/pull/12304
+- Fix(portduino): honour Display/Touchscreen spidev bus and device by @NomDeTom in https://github.com/meshtastic/firmware/pull/12308
+- Improve Seeed Solar Node low-battery protection by @thebentern in https://github.com/meshtastic/firmware/pull/12316
+- Fix(telemetry): wake SHTC3 before SHTXX init by @szastan in https://github.com/meshtastic/firmware/pull/12328
+- ThinkNode M9: update the LR1110 transceiver firmware to 4.2 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12331
+- ThinkNode M5 to show battery full at 4.20V by @mverch67 in https://github.com/meshtastic/firmware/pull/12332
+- Radio: round 18-19 dBm down to 17 on SX127x PA_BOOST by @Kongduino in https://github.com/meshtastic/firmware/pull/12336
+- DMShell: make it opt-in by @jp-bennett in https://github.com/meshtastic/firmware/pull/12337
+- Add meshtasticd preset for CardputerZero with Cap LoRa-1262 by @thebentern in https://github.com/meshtastic/firmware/pull/12341
+- Fix INA219 detection and channel-1 power telemetry by @h3lix1 in https://github.com/meshtastic/firmware/pull/12342
+- NodeDB: clamp the LoRa config after the channels are loaded by @Kongduino in https://github.com/meshtastic/firmware/pull/12344
+- MenuHandler: handle the GPS menus when GPS is excluded by @Kongduino in https://github.com/meshtastic/firmware/pull/12345
+- MenuHandler: handle ThemeMenu without TFT coloring by @Kongduino in https://github.com/meshtastic/firmware/pull/12346
+- GPS: match every identity a cached probe model can answer to by @jp-bennett in https://github.com/meshtastic/firmware/pull/12352
+- Close BaseUI menus on BACK as well as CANCEL by @jamesarich in https://github.com/meshtastic/firmware/pull/12358
+- Retry a dependency install that times out by @jp-bennett in https://github.com/meshtastic/firmware/pull/12360
+- Keep the main loop awake while the user button is pressed (fixes missed presses on battery) by @andgju in https://github.com/meshtastic/firmware/pull/12362
+- Fix(esp32): keep the HybridCompile pass out of the variant directory by @jp-bennett in https://github.com/meshtastic/firmware/pull/12366
+- LR11x0: recover an interrupted transceiver firmware update from the bootloader by @h3lix1 in https://github.com/meshtastic/firmware/pull/12367
+- Fix(telemetry): omit RadSens radiation on failed I2C read by @gztproject in https://github.com/meshtastic/firmware/pull/12370
+- Evaluate DST from the local wall clock in getTZOffset() by @dzienisz in https://github.com/meshtastic/firmware/pull/12372
+- Retry an ESP32 build whose ESP-IDF component fetch fails by @jp-bennett in https://github.com/meshtastic/firmware/pull/12375
+- Fix(nrf52): guard the console drain where there is no TinyUSB by @jp-bennett in https://github.com/meshtastic/firmware/pull/12376
+- S&F: preserve XEdDSA signed verdict when replaying to the local phone by @Kongduino in https://github.com/meshtastic/firmware/pull/12400
+- BLE: generate a fresh pairing passkey for every pairing (security hardening) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12409
+- ThinkNode M1: find the AG3352 UART and park it before the probe by @Kongduino in https://github.com/meshtastic/firmware/pull/12418
+- Thinknode M5: fix GPS version detection + device switch off at 3.3V by @mverch67 in https://github.com/meshtastic/firmware/pull/12424
+- Fix(radio): tune the slot resolveFrequencySlot() names by @NomDeTom in https://github.com/meshtastic/firmware/pull/12427
+- Match message wrap width to where lines are drawn by @mntszk in https://github.com/meshtastic/firmware/pull/12428
+- Fix(router): only clamp ROUTER_LATE and CLIENT_BASE on LoRa duplicates by @tylerpieper in https://github.com/meshtastic/firmware/pull/12430
+- Keep altitude presence in position broadcasts by @jamesarich in https://github.com/meshtastic/firmware/pull/12434
+- Fix(radio): stop sliding future tx_after on RX/TX interrupts and allow timer shortening by @tylerpieper in https://github.com/meshtastic/firmware/pull/12436
+- Fix(mesh): evict most-overdue late packets first and defer retries while in txQueue by @tylerpieper in https://github.com/meshtastic/firmware/pull/12437
+- Remove or fix native tests that cannot meaningfully fail by @jp-bennett in https://github.com/meshtastic/firmware/pull/12449
+- Run Docker native tests through run-tests.sh for a graded verdict by @jamesarich in https://github.com/meshtastic/firmware/pull/12450
+- Make vacuous and removed test cases call the real code by @NomDeTom in https://github.com/meshtastic/firmware/pull/12454
+- Fix deprecated volatile operations for C++20 by @vidplace7 in https://github.com/meshtastic/firmware/pull/12465
+- Heltec V4 TFT: cap the MUI node list at 128 by @MicroNateId in https://github.com/meshtastic/firmware/pull/12468
+- Fix(L2): control GNSS rail through PCA9535 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12474
+- Remove the alterReceived module hooks by @jp-bennett in https://github.com/meshtastic/firmware/pull/12478
+- Never derive a reserved node number from the PKI key by @jp-bennett in https://github.com/meshtastic/firmware/pull/12479
+- Fix Wio Tracker L1 QSPI flash pin numbers by @mntszk in https://github.com/meshtastic/firmware/pull/12484
+- Touch: time presses and releases in the interrupt (TOUCH_INT_LEVEL) by @Kongduino in https://github.com/meshtastic/firmware/pull/12486
+- Fix(nodedb): persist changes to the last-heard LoRa slot by @thebentern in https://github.com/meshtastic/firmware/pull/12489
+- Fix(nodedb): record the RF hear for packets the router does not deliver by @jamesarich in https://github.com/meshtastic/firmware/pull/12490
+- LR2021: set the regulator from STBY_RC by @caveman99 in https://github.com/meshtastic/firmware/pull/12493
+- Record the NimBLE connection handle on connect by @kernel-oops in https://github.com/meshtastic/firmware/pull/12496
+- I2C scan: recognise a DS248X by its RST bit, not 0x16 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12497
+- ESP32: clear stale GPIO interrupts at boot by @jp-bennett in https://github.com/meshtastic/firmware/pull/12508
+- Text input: clear the color regions of the frame underneath by @Kongduino in https://github.com/meshtastic/firmware/pull/12509
+- TFT: turn the screen with the device, from the accelerometer by @Kongduino in https://github.com/meshtastic/firmware/pull/12510
+- Fix(router): keep a favorite router's free hop when a far node shares its relay byte by @jp-bennett in https://github.com/meshtastic/firmware/pull/12514
+- TransmitHistory: keep send age across deep sleep without a clock by @oscgonfer in https://github.com/meshtastic/firmware/pull/12517
+- Fix(inkhud): remove deprecated REPEATER role from menu by @jtoledo3970 in https://github.com/meshtastic/firmware/pull/12521
+- Fix the feather_diy and seeed_wio_tracker_L2-tft builds by @jp-bennett in https://github.com/meshtastic/firmware/pull/12523
+
+## ⚙️ Dependencies
+
+- Update LovyanGFX to v1.2.35 by @app/renovate in https://github.com/meshtastic/firmware/pull/11854
+- Update meshtastic/device-ui digest to 6ad0e2e by @app/renovate in https://github.com/meshtastic/firmware/pull/12058
+- T-Deck: Enable gesture recognition (MUI map) by @mverch67 in https://github.com/meshtastic/firmware/pull/12224
+- MUI: adapt to device-ui storage (FATFS) and SD bus classes for SD card by @mverch67 in https://github.com/meshtastic/firmware/pull/12249
+- Pin RadioLib at the #1895 merge (5878f990) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12277
+- Update nanopb to v0.4.9.3 by @vidplace7 in https://github.com/meshtastic/firmware/pull/12383
+- Update node to v26 by @app/renovate in https://github.com/meshtastic/firmware/pull/12386
+- Update meshtastic/device-ui digest to fb3c069 by @app/renovate in https://github.com/meshtastic/firmware/pull/12445
+- Update Adafruit INA260 to v1.5.4 by @app/renovate in https://github.com/meshtastic/firmware/pull/12453
+- STM32: Update GCC to v14 by @vidplace7 in https://github.com/meshtastic/firmware/pull/12464
+
+**Full Changelog**: https://github.com/meshtastic/firmware/compare/v2.8.2.4c89b69...v2.8.3.4b66e50

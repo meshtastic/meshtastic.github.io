@@ -1,0 +1,43 @@
+{
+  "version": "2.8.3.4b66e50",
+  "build_epoch": 1795910400,
+  "platformioTarget": "t-impulse-plus",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-t-impulse-plus-2.8.3.4b66e50.elf",
+      "md5": "e2363e0ae388fa8a9ab59222e57f2620",
+      "bytes": 1186808
+    },
+    {
+      "name": "firmware-t-impulse-plus-2.8.3.4b66e50.hex",
+      "md5": "08e288994c054b9f7c37a294f5f2c98e",
+      "bytes": 2040281
+    },
+    {
+      "name": "firmware-t-impulse-plus-2.8.3.4b66e50.uf2",
+      "md5": "8e54346da03708f06b7eee0e807e778a",
+      "bytes": 1451008
+    },
+    {
+      "name": "firmware-t-impulse-plus-2.8.3.4b66e50-ota.zip",
+      "md5": "8f631bdb8d8426f9a7a81e1a58c2f534",
+      "bytes": 726321
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 105264,
+  "flash_bytes": 725344,
+  "hwModel": 135,
+  "hwModelSlug": "T_IMPULSE_PLUS",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "LILYGO T-Impulse Plus",
+  "supportLevel": 1,
+  "tags": [
+    "LilyGo"
+  ],
+  "requiresDfu": true
+}

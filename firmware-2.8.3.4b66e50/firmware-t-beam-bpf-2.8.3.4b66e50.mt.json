@@ -1,0 +1,104 @@
+{
+  "version": "2.8.3.4b66e50",
+  "build_epoch": 1795910400,
+  "platformioTarget": "t-beam-bpf",
+  "mcu": "esp32s3",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-t-beam-bpf-2.8.3.4b66e50.elf",
+      "md5": "6e392917e3d728230aff37830225d530",
+      "bytes": 48800516
+    },
+    {
+      "name": "firmware-t-beam-bpf-2.8.3.4b66e50.bin",
+      "md5": "103df6d1c308daa9769fbed47b732acf",
+      "bytes": 2357392,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-t-beam-bpf-2.8.3.4b66e50.factory.bin",
+      "md5": "b4ddb37139fb7fabc156627b39c4704e",
+      "bytes": 2422928
+    },
+    {
+      "name": "littlefs-t-beam-bpf-2.8.3.4b66e50.bin",
+      "md5": "236a8b15b3b5141db1cde1942e5bae4b",
+      "bytes": 3538944,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32s3-ota.bin",
+      "md5": "497d3108c038f8a6b5f4e234a1156c8a",
+      "bytes": 636544,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 99060,
+  "flash_bytes": 2382211,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x9000",
+      "size": "0x5000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0xe000",
+      "size": "0x2000",
+      "flags": ""
+    },
+    {
+      "name": "app0",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x10000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "app1",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x650000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0xc90000",
+      "size": "0x360000",
+      "flags": ""
+    },
+    {
+      "name": "coredump",
+      "type": "data",
+      "subtype": "coredump",
+      "offset": "0xFF0000",
+      "size": "0x10000",
+      "flags": ""
+    }
+  ],
+  "hwModel": 124,
+  "hwModelSlug": "TBEAM_BPF",
+  "architecture": "esp32-s3",
+  "activelySupported": true,
+  "displayName": "LILYGO T-Beam BPF",
+  "supportLevel": 3,
+  "images": [
+    "tbeam-bpf.svg"
+  ],
+  "tags": [
+    "LilyGo"
+  ],
+  "partitionScheme": "16MB"
+}

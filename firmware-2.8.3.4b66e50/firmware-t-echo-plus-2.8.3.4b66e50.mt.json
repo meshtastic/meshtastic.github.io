@@ -1,0 +1,46 @@
+{
+  "version": "2.8.3.4b66e50",
+  "build_epoch": 1795910400,
+  "platformioTarget": "t-echo-plus",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-t-echo-plus-2.8.3.4b66e50.elf",
+      "md5": "8682fa03860ba7b265708210dbbf6da7",
+      "bytes": 1213912
+    },
+    {
+      "name": "firmware-t-echo-plus-2.8.3.4b66e50.hex",
+      "md5": "d77787f331cb7737b4f4df5fabaa6168",
+      "bytes": 2095885
+    },
+    {
+      "name": "firmware-t-echo-plus-2.8.3.4b66e50.uf2",
+      "md5": "b64f017a36af1dc4085551ace0878a26",
+      "bytes": 1490432
+    },
+    {
+      "name": "firmware-t-echo-plus-2.8.3.4b66e50-ota.zip",
+      "md5": "b392110dcb1aad09f52841307bbc9ec1",
+      "bytes": 746071
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 88200,
+  "flash_bytes": 745112,
+  "hwModel": 33,
+  "hwModelSlug": "T_ECHO_PLUS",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "LILYGO T-Echo Plus",
+  "supportLevel": 1,
+  "images": [
+    "t-echo_plus.svg"
+  ],
+  "tags": [
+    "LilyGo"
+  ],
+  "requiresDfu": true
+}

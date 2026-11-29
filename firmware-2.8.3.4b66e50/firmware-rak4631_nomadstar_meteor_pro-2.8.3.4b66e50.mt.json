@@ -1,0 +1,46 @@
+{
+  "version": "2.8.3.4b66e50",
+  "build_epoch": 1795910400,
+  "platformioTarget": "rak4631_nomadstar_meteor_pro",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-rak4631_nomadstar_meteor_pro-2.8.3.4b66e50.elf",
+      "md5": "bd4292e2654f12b9c0aaae07504c29d9",
+      "bytes": 1199836
+    },
+    {
+      "name": "firmware-rak4631_nomadstar_meteor_pro-2.8.3.4b66e50.hex",
+      "md5": "7811300e2b449b7992db545f13361182",
+      "bytes": 2070100
+    },
+    {
+      "name": "firmware-rak4631_nomadstar_meteor_pro-2.8.3.4b66e50.uf2",
+      "md5": "a04ba33c63ade5f7fa7687751f550c62",
+      "bytes": 1472000
+    },
+    {
+      "name": "firmware-rak4631_nomadstar_meteor_pro-2.8.3.4b66e50-ota.zip",
+      "md5": "fc2e6790d9b877ee272b3b745f6b540c",
+      "bytes": 737005
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 97048,
+  "flash_bytes": 735944,
+  "hwModel": 96,
+  "hwModelSlug": "NOMADSTAR_METEOR_PRO",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "NomadStar Meteor Pro",
+  "supportLevel": 1,
+  "images": [
+    "meteor_pro.svg"
+  ],
+  "tags": [
+    "NomadStar"
+  ],
+  "requiresDfu": true
+}

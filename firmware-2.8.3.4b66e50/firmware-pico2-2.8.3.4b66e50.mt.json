@@ -1,0 +1,32 @@
+{
+  "version": "2.8.3.4b66e50",
+  "build_epoch": 1795910400,
+  "platformioTarget": "pico2",
+  "mcu": "rp2350",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-pico2-2.8.3.4b66e50.elf",
+      "md5": "9b1081a9b1132e9bf2a1c2eea2130be2",
+      "bytes": 2743776
+    },
+    {
+      "name": "firmware-pico2-2.8.3.4b66e50.bin",
+      "md5": "67e1a4edf890daec01e6a67594152055",
+      "bytes": 765572,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-pico2-2.8.3.4b66e50.uf2",
+      "md5": "3736538c5f75410322b936806b6d70da",
+      "bytes": 1531392
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 83164,
+  "flash_bytes": 1208452,
+  "architecture": "rp2350",
+  "displayName": "pico2",
+  "activelySupported": false
+}
