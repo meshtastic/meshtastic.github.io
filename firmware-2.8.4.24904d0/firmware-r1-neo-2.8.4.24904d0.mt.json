@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.24904d0",
+  "build_epoch": 1798070400,
+  "platformioTarget": "r1-neo",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-r1-neo-2.8.4.24904d0.elf",
+      "md5": "a061e3613fe73c2b54691c13bfdfb9d6",
+      "bytes": 955348
+    },
+    {
+      "name": "firmware-r1-neo-2.8.4.24904d0.hex",
+      "md5": "ecb4b6057a78066ba9c073e7ccdec1fc",
+      "bytes": 1633958
+    },
+    {
+      "name": "firmware-r1-neo-2.8.4.24904d0.uf2",
+      "md5": "4404de4296ea7a37678925e13d266630",
+      "bytes": 1162240
+    },
+    {
+      "name": "firmware-r1-neo-2.8.4.24904d0-ota.zip",
+      "md5": "eb266cc0632e50555bacc8bc813be84b",
+      "bytes": 581817
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 86648,
+  "flash_bytes": 580888,
+  "hwModel": 101,
+  "hwModelSlug": "MUZI_R1_NEO",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "muzi R1 Neo",
+  "supportLevel": 1,
+  "images": [
+    "muzi_r1_neo.svg"
+  ],
+  "tags": [
+    "muzi"
+  ],
+  "requiresDfu": true
+}

@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.24904d0",
+  "build_epoch": 1798070400,
+  "platformioTarget": "thinknode_m1",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-thinknode_m1-2.8.4.24904d0.elf",
+      "md5": "c3d9961a3d464b1c330f579914e96027",
+      "bytes": 1219276
+    },
+    {
+      "name": "firmware-thinknode_m1-2.8.4.24904d0.hex",
+      "md5": "9205ee9d3d326d3820b62b3611e8d563",
+      "bytes": 2112371
+    },
+    {
+      "name": "firmware-thinknode_m1-2.8.4.24904d0.uf2",
+      "md5": "428294e26cbe5c32c2a426a4ce93bcae",
+      "bytes": 1502208
+    },
+    {
+      "name": "firmware-thinknode_m1-2.8.4.24904d0-ota.zip",
+      "md5": "806e838bf03c6b3f5859ec17699d4ac3",
+      "bytes": 751941
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 88344,
+  "flash_bytes": 750976,
+  "hwModel": 89,
+  "hwModelSlug": "THINKNODE_M1",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "ThinkNode M1",
+  "supportLevel": 1,
+  "images": [
+    "thinknode_m1.svg"
+  ],
+  "tags": [
+    "Elecrow"
+  ],
+  "requiresDfu": true
+}

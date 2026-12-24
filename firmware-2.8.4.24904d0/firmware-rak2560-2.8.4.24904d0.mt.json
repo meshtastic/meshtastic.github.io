@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.24904d0",
+  "build_epoch": 1798070400,
+  "platformioTarget": "rak2560",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-rak2560-2.8.4.24904d0.elf",
+      "md5": "312bc54f9d7c74efc54d1782451de2c6",
+      "bytes": 1214568
+    },
+    {
+      "name": "firmware-rak2560-2.8.4.24904d0.hex",
+      "md5": "ea653a701204d8ba901d2b158ec7e67f",
+      "bytes": 2094326
+    },
+    {
+      "name": "firmware-rak2560-2.8.4.24904d0.uf2",
+      "md5": "5b9d4291499dfd9f0d0951050dcf771b",
+      "bytes": 1489408
+    },
+    {
+      "name": "firmware-rak2560-2.8.4.24904d0-ota.zip",
+      "md5": "2da500a675480f95002f8cdc1b5455ca",
+      "bytes": 745495
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 97912,
+  "flash_bytes": 744560,
+  "hwModel": 22,
+  "hwModelSlug": "WISMESH_HUB",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "RAK WisMesh Repeater",
+  "supportLevel": 1,
+  "images": [
+    "rak2560.svg"
+  ],
+  "tags": [
+    "RAK"
+  ],
+  "requiresDfu": true
+}

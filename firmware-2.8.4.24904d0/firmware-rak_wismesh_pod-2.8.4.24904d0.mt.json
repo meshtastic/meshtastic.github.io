@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.24904d0",
+  "build_epoch": 1798070400,
+  "platformioTarget": "rak_wismesh_pod",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-rak_wismesh_pod-2.8.4.24904d0.elf",
+      "md5": "5a95a42e234296151dcec437a1e5dc7d",
+      "bytes": 935132
+    },
+    {
+      "name": "firmware-rak_wismesh_pod-2.8.4.24904d0.hex",
+      "md5": "d58253f8900e3e2e1033aa4f6d331c16",
+      "bytes": 1597463
+    },
+    {
+      "name": "firmware-rak_wismesh_pod-2.8.4.24904d0.uf2",
+      "md5": "7860512c1a052a0e5fbea4cc417d7891",
+      "bytes": 1136128
+    },
+    {
+      "name": "firmware-rak_wismesh_pod-2.8.4.24904d0-ota.zip",
+      "md5": "8d1886762c773578b0fee31802f1b385",
+      "bytes": 568895
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 86664,
+  "flash_bytes": 567912,
+  "hwModel": 105,
+  "hwModelSlug": "WISMESH_TAG",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "RAK WisMesh Pod",
+  "supportLevel": 1,
+  "images": [
+    "rak_wismesh_tag.svg"
+  ],
+  "tags": [
+    "RAK"
+  ],
+  "requiresDfu": true
+}

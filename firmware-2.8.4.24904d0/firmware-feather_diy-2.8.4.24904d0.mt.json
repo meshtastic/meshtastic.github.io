@@ -1,0 +1,37 @@
+{
+  "version": "2.8.4.24904d0",
+  "build_epoch": 1798070400,
+  "platformioTarget": "feather_diy",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-feather_diy-2.8.4.24904d0.elf",
+      "md5": "a47be52eee45fab17b0c3cafd393c796",
+      "bytes": 1201516
+    },
+    {
+      "name": "firmware-feather_diy-2.8.4.24904d0.hex",
+      "md5": "c88b98987e4786b3dc56011ca557240b",
+      "bytes": 2078576
+    },
+    {
+      "name": "firmware-feather_diy-2.8.4.24904d0.uf2",
+      "md5": "3c204b68f6cd0dde3d33d3f23d13c0ac",
+      "bytes": 1478144
+    },
+    {
+      "name": "firmware-feather_diy-2.8.4.24904d0-ota.zip",
+      "md5": "4b5ab026fb8b57203a2aac7aeaf7fd1a",
+      "bytes": 739918
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 97136,
+  "flash_bytes": 738960,
+  "architecture": "nrf52840",
+  "requiresDfu": true,
+  "displayName": "feather_diy",
+  "activelySupported": false
+}

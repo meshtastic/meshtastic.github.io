@@ -1,0 +1,37 @@
+{
+  "version": "2.8.4.24904d0",
+  "build_epoch": 1798070400,
+  "platformioTarget": "thinknode_m4",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-thinknode_m4-2.8.4.24904d0.elf",
+      "md5": "5eff172c294488682314c8e796059aa7",
+      "bytes": 1196544
+    },
+    {
+      "name": "firmware-thinknode_m4-2.8.4.24904d0.hex",
+      "md5": "7114a3f4aec928f2aad3ba86e81dc4a0",
+      "bytes": 2068406
+    },
+    {
+      "name": "firmware-thinknode_m4-2.8.4.24904d0.uf2",
+      "md5": "e7ca1010c2b80030a551223174c0a97a",
+      "bytes": 1470976
+    },
+    {
+      "name": "firmware-thinknode_m4-2.8.4.24904d0-ota.zip",
+      "md5": "290e591214dff212e08f36cc26fe104f",
+      "bytes": 736309
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 88256,
+  "flash_bytes": 735344,
+  "architecture": "nrf52840",
+  "requiresDfu": true,
+  "displayName": "thinknode_m4",
+  "activelySupported": false
+}

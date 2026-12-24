@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.24904d0",
+  "build_epoch": 1798070400,
+  "platformioTarget": "heltec-rc52",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-heltec-rc52-2.8.4.24904d0.elf",
+      "md5": "970d509bd497fe351a536f943a2e9c21",
+      "bytes": 1246580
+    },
+    {
+      "name": "firmware-heltec-rc52-2.8.4.24904d0.hex",
+      "md5": "30087943cbaf3adcb6cd7b2693db8437",
+      "bytes": 2163913
+    },
+    {
+      "name": "firmware-heltec-rc52-2.8.4.24904d0.uf2",
+      "md5": "f6997a22ddddf9b215c56eff145a2ccd",
+      "bytes": 1539072
+    },
+    {
+      "name": "firmware-heltec-rc52-2.8.4.24904d0-ota.zip",
+      "md5": "1a49e0df038208c0db398efb340093dd",
+      "bytes": 770255
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 97376,
+  "flash_bytes": 769296,
+  "hwModel": 142,
+  "hwModelSlug": "HELTEC_RC52",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "Heltec RC52",
+  "supportLevel": 1,
+  "images": [
+    "heltec-rc52.svg"
+  ],
+  "tags": [
+    "Heltec"
+  ],
+  "requiresDfu": true
+}

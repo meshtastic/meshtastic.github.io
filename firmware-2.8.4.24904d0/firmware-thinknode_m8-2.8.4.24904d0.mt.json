@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.24904d0",
+  "build_epoch": 1798070400,
+  "platformioTarget": "thinknode_m8",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-thinknode_m8-2.8.4.24904d0.elf",
+      "md5": "e1263f914ffc2c05278f72ff7d29c01d",
+      "bytes": 1219160
+    },
+    {
+      "name": "firmware-thinknode_m8-2.8.4.24904d0.hex",
+      "md5": "34a0b9da33c9dedc4ab1f70c37ab4a15",
+      "bytes": 2109835
+    },
+    {
+      "name": "firmware-thinknode_m8-2.8.4.24904d0.uf2",
+      "md5": "51c4204cd3d8f60f6bae9c283b6e96ad",
+      "bytes": 1500160
+    },
+    {
+      "name": "firmware-thinknode_m8-2.8.4.24904d0-ota.zip",
+      "md5": "6b89d500e2a502d0ee4190bba18d0a4d",
+      "bytes": 751037
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 88288,
+  "flash_bytes": 750072,
+  "hwModel": 130,
+  "hwModelSlug": "THINKNODE_M8",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "Elecrow ThinkNode M8",
+  "supportLevel": 1,
+  "images": [
+    "thinknode_m8.svg"
+  ],
+  "tags": [
+    "Elecrow"
+  ],
+  "requiresDfu": true
+}

@@ -1,0 +1,101 @@
+{
+  "version": "2.8.4.24904d0",
+  "build_epoch": 1798070400,
+  "platformioTarget": "t-connect-pro",
+  "mcu": "esp32s3",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-t-connect-pro-2.8.4.24904d0.elf",
+      "md5": "f1a5fa0c839b1128e84d79e297ac9328",
+      "bytes": 52846320
+    },
+    {
+      "name": "firmware-t-connect-pro-2.8.4.24904d0.bin",
+      "md5": "09c9409ef268af7291ab5b1d7a2fb895",
+      "bytes": 2457920,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-t-connect-pro-2.8.4.24904d0.factory.bin",
+      "md5": "17afea1761f487a6fe6bed8295077b33",
+      "bytes": 2523456
+    },
+    {
+      "name": "littlefs-t-connect-pro-2.8.4.24904d0.bin",
+      "md5": "c0b135789626c0aae390dbf1e1dd43fe",
+      "bytes": 3538944,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32s3-ota.bin",
+      "md5": "497d3108c038f8a6b5f4e234a1156c8a",
+      "bytes": 636544,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 101568,
+  "flash_bytes": 2482743,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x9000",
+      "size": "0x5000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0xe000",
+      "size": "0x2000",
+      "flags": ""
+    },
+    {
+      "name": "app0",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x10000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "app1",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x650000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0xc90000",
+      "size": "0x360000",
+      "flags": ""
+    },
+    {
+      "name": "coredump",
+      "type": "data",
+      "subtype": "coredump",
+      "offset": "0xFF0000",
+      "size": "0x10000",
+      "flags": ""
+    }
+  ],
+  "hwModel": 147,
+  "hwModelSlug": "T_CONNECT_PRO",
+  "architecture": "esp32-s3",
+  "activelySupported": true,
+  "displayName": "LILYGO T-Connect Pro",
+  "supportLevel": 3,
+  "tags": [
+    "LilyGo"
+  ],
+  "partitionScheme": "16MB"
+}
