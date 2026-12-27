@@ -1,0 +1,32 @@
+{
+  "version": "2.8.4.518d1da",
+  "build_epoch": 1798329600,
+  "platformioTarget": "seeed_xiao_rp2350",
+  "mcu": "rp2350",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-seeed_xiao_rp2350-2.8.4.518d1da.elf",
+      "md5": "4d4377a4a63034ced787c071cc15643e",
+      "bytes": 2749004
+    },
+    {
+      "name": "firmware-seeed_xiao_rp2350-2.8.4.518d1da.bin",
+      "md5": "f8dee83a6a9e5b37160dc3d79d686871",
+      "bytes": 770468,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-seeed_xiao_rp2350-2.8.4.518d1da.uf2",
+      "md5": "d7b20dbfd0e8dac9edea0de077f9d361",
+      "bytes": 1541120
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 83272,
+  "flash_bytes": 1213240,
+  "architecture": "rp2350",
+  "displayName": "seeed_xiao_rp2350",
+  "activelySupported": false
+}

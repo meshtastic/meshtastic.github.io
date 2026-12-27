@@ -1,0 +1,32 @@
+{
+  "version": "2.8.4.518d1da",
+  "build_epoch": 1798329600,
+  "platformioTarget": "rak3172",
+  "mcu": "stm32wle5ccu",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-rak3172-2.8.4.518d1da.elf",
+      "md5": "7f181c94e5241b5fa10e578ed58988a0",
+      "bytes": 8906824
+    },
+    {
+      "name": "firmware-rak3172-2.8.4.518d1da.bin",
+      "md5": "f99d24da74b3e80675a19fb0ce4b70a6",
+      "bytes": 223100,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-rak3172-2.8.4.518d1da.hex",
+      "md5": "15f974bb41a302be4823967c4f503ec0",
+      "bytes": 627610
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 25392,
+  "flash_bytes": 223092,
+  "architecture": "stm32",
+  "displayName": "rak3172",
+  "activelySupported": false
+}

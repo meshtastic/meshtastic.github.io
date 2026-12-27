@@ -1,0 +1,43 @@
+{
+  "version": "2.8.4.518d1da",
+  "build_epoch": 1798329600,
+  "platformioTarget": "heltec-mesh-pocket-v2",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-heltec-mesh-pocket-v2-2.8.4.518d1da.elf",
+      "md5": "7a32ccaf8db3af4eed8c60c19e1dbc6e",
+      "bytes": 1254820
+    },
+    {
+      "name": "firmware-heltec-mesh-pocket-v2-2.8.4.518d1da.hex",
+      "md5": "1ba7f1111e345a6d4daeb6bcc0df54d0",
+      "bytes": 2180563
+    },
+    {
+      "name": "firmware-heltec-mesh-pocket-v2-2.8.4.518d1da.uf2",
+      "md5": "5138c8bc7edab2943a3c9ef5fe8795b3",
+      "bytes": 1550848
+    },
+    {
+      "name": "firmware-heltec-mesh-pocket-v2-2.8.4.518d1da-ota.zip",
+      "md5": "80b456209d432a4e4b6c6f92ed0535b0",
+      "bytes": 776232
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 98120,
+  "flash_bytes": 775216,
+  "hwModel": 152,
+  "hwModelSlug": "HELTEC_MESH_POCKET_V2",
+  "architecture": "nrf52840",
+  "activelySupported": false,
+  "displayName": "Heltec Mesh Pocket V2",
+  "supportLevel": 3,
+  "tags": [
+    "Heltec"
+  ],
+  "requiresDfu": true
+}

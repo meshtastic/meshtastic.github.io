@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.518d1da",
+  "build_epoch": 1798329600,
+  "platformioTarget": "thinknode_m6",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-thinknode_m6-2.8.4.518d1da.elf",
+      "md5": "3bb24faadfd0971c254a8892d88cd270",
+      "bytes": 1206956
+    },
+    {
+      "name": "firmware-thinknode_m6-2.8.4.518d1da.hex",
+      "md5": "bfddbf161dc8934a726984c67fe9f992",
+      "bytes": 2091311
+    },
+    {
+      "name": "firmware-thinknode_m6-2.8.4.518d1da.uf2",
+      "md5": "27923da2704836b73fa8be820f9f4ff9",
+      "bytes": 1487360
+    },
+    {
+      "name": "firmware-thinknode_m6-2.8.4.518d1da-ota.zip",
+      "md5": "7057e6a69c3a58c9cdef78afbba09e5d",
+      "bytes": 744453
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 97184,
+  "flash_bytes": 743488,
+  "hwModel": 120,
+  "hwModelSlug": "THINKNODE_M6",
+  "architecture": "nrf52840",
+  "activelySupported": false,
+  "displayName": "ThinkNode M6",
+  "supportLevel": 1,
+  "images": [
+    "thinknode_m6.svg"
+  ],
+  "tags": [
+    "Elecrow"
+  ],
+  "requiresDfu": true
+}
