@@ -1,0 +1,107 @@
+{
+  "version": "2.8.4.f14ced3",
+  "build_epoch": 1798675200,
+  "platformioTarget": "t5s3_epaper_inkhud",
+  "mcu": "esp32s3",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-t5s3_epaper_inkhud-2.8.4.f14ced3.elf",
+      "md5": "8ed26cfadbdd7902e59bac5611d17cd7",
+      "bytes": 56991084
+    },
+    {
+      "name": "firmware-t5s3_epaper_inkhud-2.8.4.f14ced3.bin",
+      "md5": "93f886c062de2fa7b8c73dece9cc3d63",
+      "bytes": 2429184,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-t5s3_epaper_inkhud-2.8.4.f14ced3.factory.bin",
+      "md5": "8e2b3eebaa2e20e0718d041c2d2a8180",
+      "bytes": 2494720
+    },
+    {
+      "name": "littlefs-t5s3_epaper_inkhud-2.8.4.f14ced3.bin",
+      "md5": "94e7c27028e4410502cd81237ad4fec4",
+      "bytes": 3538944,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32s3-ota.bin",
+      "md5": "6c199f4d65a9ddb8583232b6b41dc8b4",
+      "bytes": 636496,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": true,
+  "ram_bytes": 109948,
+  "flash_bytes": 2454003,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x9000",
+      "size": "0x5000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0xe000",
+      "size": "0x2000",
+      "flags": ""
+    },
+    {
+      "name": "app0",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x10000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "app1",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x650000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0xc90000",
+      "size": "0x360000",
+      "flags": ""
+    },
+    {
+      "name": "coredump",
+      "type": "data",
+      "subtype": "coredump",
+      "offset": "0xFF0000",
+      "size": "0x10000",
+      "flags": ""
+    }
+  ],
+  "hwModel": 123,
+  "hwModelSlug": "T5_S3_EPAPER_PRO",
+  "architecture": "esp32-s3",
+  "activelySupported": true,
+  "displayName": "LilyGo T5 E-paper S3 Pro V2 InkHUD",
+  "supportLevel": 1,
+  "images": [
+    "t5s3_epaper.svg"
+  ],
+  "tags": [
+    "LilyGo"
+  ],
+  "requiresDfu": true,
+  "partitionScheme": "16MB",
+  "key": "t5s3_epaper_inkhud",
+  "variant": "H752-01 (V2) InkHUD"
+}

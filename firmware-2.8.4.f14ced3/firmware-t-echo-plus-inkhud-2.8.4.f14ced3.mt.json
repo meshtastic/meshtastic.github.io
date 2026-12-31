@@ -1,0 +1,38 @@
+{
+  "version": "2.8.4.f14ced3",
+  "build_epoch": 1798675200,
+  "platformioTarget": "t-echo-plus-inkhud",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-t-echo-plus-inkhud-2.8.4.f14ced3.elf",
+      "md5": "ef152f984603e62dd0581e2efb48afb5",
+      "bytes": 1168536
+    },
+    {
+      "name": "firmware-t-echo-plus-inkhud-2.8.4.f14ced3.hex",
+      "md5": "040b21f00657c45532e492bff0794b1b",
+      "bytes": 2028671
+    },
+    {
+      "name": "firmware-t-echo-plus-inkhud-2.8.4.f14ced3.uf2",
+      "md5": "dc1250e82b3c5b48f668745df1a266aa",
+      "bytes": 1442816
+    },
+    {
+      "name": "firmware-t-echo-plus-inkhud-2.8.4.f14ced3-ota.zip",
+      "md5": "53bf3a213f5e9164237c43e5a03de862",
+      "bytes": 722217
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": true,
+  "ram_bytes": 77328,
+  "flash_bytes": 721216,
+  "supportLevel": 1,
+  "architecture": "nrf52840",
+  "requiresDfu": true,
+  "displayName": "t-echo-plus-inkhud",
+  "activelySupported": false
+}

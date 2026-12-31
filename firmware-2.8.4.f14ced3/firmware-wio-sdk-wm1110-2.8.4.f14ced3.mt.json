@@ -1,0 +1,42 @@
+{
+  "version": "2.8.4.f14ced3",
+  "build_epoch": 1798675200,
+  "platformioTarget": "wio-sdk-wm1110",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-wio-sdk-wm1110-2.8.4.f14ced3.elf",
+      "md5": "86c0a4e4e762f1b551c7bebea86d75b6",
+      "bytes": 1182600
+    },
+    {
+      "name": "firmware-wio-sdk-wm1110-2.8.4.f14ced3.hex",
+      "md5": "7dd80e82ad00a7a9f1031a8a6a48b458",
+      "bytes": 2042711
+    },
+    {
+      "name": "firmware-wio-sdk-wm1110-2.8.4.f14ced3.merged.hex",
+      "md5": "d9608b1349894cbd3b5e29887b45c031",
+      "bytes": 2480185
+    },
+    {
+      "name": "firmware-wio-sdk-wm1110-2.8.4.f14ced3.uf2",
+      "md5": "c583ce977604bcca95ced832eac669da",
+      "bytes": 1763840
+    },
+    {
+      "name": "firmware-wio-sdk-wm1110-2.8.4.f14ced3-ota.zip",
+      "md5": "73462085af5e78e1aea16bc741289175",
+      "bytes": 727185
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 94920,
+  "flash_bytes": 726208,
+  "architecture": "nrf52840",
+  "requiresDfu": true,
+  "displayName": "wio-sdk-wm1110",
+  "activelySupported": false
+}

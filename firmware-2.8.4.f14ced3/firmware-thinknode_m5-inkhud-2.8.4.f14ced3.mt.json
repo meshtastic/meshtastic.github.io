@@ -1,0 +1,86 @@
+{
+  "version": "2.8.4.f14ced3",
+  "build_epoch": 1798675200,
+  "platformioTarget": "thinknode_m5-inkhud",
+  "mcu": "esp32s3",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-thinknode_m5-inkhud-2.8.4.f14ced3.elf",
+      "md5": "5d890bb8af317c16d95812df13d90b0d",
+      "bytes": 54172492
+    },
+    {
+      "name": "firmware-thinknode_m5-inkhud-2.8.4.f14ced3.bin",
+      "md5": "3d9345ec4ca62c1d5cff8dc03ae0b670",
+      "bytes": 2298816,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-thinknode_m5-inkhud-2.8.4.f14ced3.factory.bin",
+      "md5": "31936f61f5306770e2a81eed6908ab6b",
+      "bytes": 2364352
+    },
+    {
+      "name": "littlefs-thinknode_m5-inkhud-2.8.4.f14ced3.bin",
+      "md5": "59e537d5e135c2d10e8be52746911633",
+      "bytes": 1048576,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32s3-ota.bin",
+      "md5": "6c199f4d65a9ddb8583232b6b41dc8b4",
+      "bytes": 636496,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": true,
+  "ram_bytes": 116896,
+  "flash_bytes": 2323639,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x009000",
+      "size": "0x005000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0x00e000",
+      "size": "0x002000",
+      "flags": ""
+    },
+    {
+      "name": "app",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x010000",
+      "size": "0x250000",
+      "flags": ""
+    },
+    {
+      "name": "flashApp",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x260000",
+      "size": "0x0A0000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0x300000",
+      "size": "0x100000",
+      "flags": ""
+    }
+  ],
+  "architecture": "esp32-s3",
+  "displayName": "thinknode_m5-inkhud",
+  "activelySupported": false
+}

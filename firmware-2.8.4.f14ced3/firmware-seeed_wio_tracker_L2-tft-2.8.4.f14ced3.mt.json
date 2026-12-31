@@ -1,0 +1,104 @@
+{
+  "version": "2.8.4.f14ced3",
+  "build_epoch": 1798675200,
+  "platformioTarget": "seeed_wio_tracker_L2-tft",
+  "mcu": "esp32s3",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-seeed_wio_tracker_L2-tft-2.8.4.f14ced3.elf",
+      "md5": "e0a07e84547a4650939de2e1d290c966",
+      "bytes": 63963792
+    },
+    {
+      "name": "firmware-seeed_wio_tracker_L2-tft-2.8.4.f14ced3.bin",
+      "md5": "99c8ee4a286af2ef5355fefd1fe08cb5",
+      "bytes": 3960368,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-seeed_wio_tracker_L2-tft-2.8.4.f14ced3.factory.bin",
+      "md5": "cc21f9f6d339a395a89616822ade1775",
+      "bytes": 4025904
+    },
+    {
+      "name": "littlefs-seeed_wio_tracker_L2-tft-2.8.4.f14ced3.bin",
+      "md5": "ab45b8b0cd76edc5334648f8290fb8fd",
+      "bytes": 3538944,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32s3-ota.bin",
+      "md5": "6c199f4d65a9ddb8583232b6b41dc8b4",
+      "bytes": 636496,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": true,
+  "has_inkhud": false,
+  "ram_bytes": 138792,
+  "flash_bytes": 3985183,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x9000",
+      "size": "0x5000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0xe000",
+      "size": "0x2000",
+      "flags": ""
+    },
+    {
+      "name": "app0",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x10000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "app1",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x650000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0xc90000",
+      "size": "0x360000",
+      "flags": ""
+    },
+    {
+      "name": "coredump",
+      "type": "data",
+      "subtype": "coredump",
+      "offset": "0xFF0000",
+      "size": "0x10000",
+      "flags": ""
+    }
+  ],
+  "hwModel": 137,
+  "hwModelSlug": "SEEED_WIO_TRACKER_L2",
+  "architecture": "esp32-s3",
+  "activelySupported": true,
+  "displayName": "Seeed Wio Tracker L2",
+  "supportLevel": 1,
+  "images": [
+    "wio_tracker_l2_case.svg"
+  ],
+  "tags": [
+    "Seeed"
+  ],
+  "requiresDfu": true
+}

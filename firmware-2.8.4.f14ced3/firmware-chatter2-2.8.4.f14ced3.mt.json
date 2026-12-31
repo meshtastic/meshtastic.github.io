@@ -1,0 +1,86 @@
+{
+  "version": "2.8.4.f14ced3",
+  "build_epoch": 1798675200,
+  "platformioTarget": "chatter2",
+  "mcu": "esp32",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-chatter2-2.8.4.f14ced3.elf",
+      "md5": "a2d918859ea650dbdba665310c7d11f7",
+      "bytes": 43168328
+    },
+    {
+      "name": "firmware-chatter2-2.8.4.f14ced3.bin",
+      "md5": "1ae8b71ed4b377b386c4d4a00177bd10",
+      "bytes": 2121440,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-chatter2-2.8.4.f14ced3.factory.bin",
+      "md5": "3bd5c3837d5f9915ea8abe785dc3a575",
+      "bytes": 2186976
+    },
+    {
+      "name": "littlefs-chatter2-2.8.4.f14ced3.bin",
+      "md5": "0980d56bec0174dd2c0e72d28872a857",
+      "bytes": 1048576,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32-ota.bin",
+      "md5": "819bdafb17b494df74547ae99c01fb63",
+      "bytes": 642048,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 110812,
+  "flash_bytes": 2146118,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x009000",
+      "size": "0x005000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0x00e000",
+      "size": "0x002000",
+      "flags": ""
+    },
+    {
+      "name": "app",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x010000",
+      "size": "0x250000",
+      "flags": ""
+    },
+    {
+      "name": "flashApp",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x260000",
+      "size": "0x0A0000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0x300000",
+      "size": "0x100000",
+      "flags": ""
+    }
+  ],
+  "architecture": "esp32",
+  "displayName": "chatter2",
+  "activelySupported": false
+}

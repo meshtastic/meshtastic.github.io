@@ -1,0 +1,32 @@
+{
+  "version": "2.8.4.f14ced3",
+  "build_epoch": 1798675200,
+  "platformioTarget": "seeed_xiao_rp2040",
+  "mcu": "rp2040",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-seeed_xiao_rp2040-2.8.4.f14ced3.elf",
+      "md5": "8bd4dc0cf9fc7913fd5922ad5438cbf8",
+      "bytes": 2774964
+    },
+    {
+      "name": "firmware-seeed_xiao_rp2040-2.8.4.f14ced3.bin",
+      "md5": "e0b2335512fb4d845606a18d32b39a9e",
+      "bytes": 786120,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-seeed_xiao_rp2040-2.8.4.f14ced3.uf2",
+      "md5": "8b480743cd8f057336c380ab6ff63991",
+      "bytes": 1572352
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 81536,
+  "flash_bytes": 968552,
+  "architecture": "rp2040",
+  "displayName": "seeed_xiao_rp2040",
+  "activelySupported": false
+}

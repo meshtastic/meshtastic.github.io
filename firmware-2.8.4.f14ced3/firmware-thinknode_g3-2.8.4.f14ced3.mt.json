@@ -1,0 +1,86 @@
+{
+  "version": "2.8.4.f14ced3",
+  "build_epoch": 1798675200,
+  "platformioTarget": "thinknode_g3",
+  "mcu": "esp32s3",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-thinknode_g3-2.8.4.f14ced3.elf",
+      "md5": "14acde1246abc6922b4c3d1648323205",
+      "bytes": 48891864
+    },
+    {
+      "name": "firmware-thinknode_g3-2.8.4.f14ced3.bin",
+      "md5": "2b125137f0245153c6f584da08eebb56",
+      "bytes": 2359088,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-thinknode_g3-2.8.4.f14ced3.factory.bin",
+      "md5": "d5a5b7ca9161c7a9ebb269fa9d352522",
+      "bytes": 2424624
+    },
+    {
+      "name": "littlefs-thinknode_g3-2.8.4.f14ced3.bin",
+      "md5": "8502c2327c212de271eb05e16abe010d",
+      "bytes": 1048576,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32s3-ota.bin",
+      "md5": "6c199f4d65a9ddb8583232b6b41dc8b4",
+      "bytes": 636496,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 100040,
+  "flash_bytes": 2383911,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x009000",
+      "size": "0x005000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0x00e000",
+      "size": "0x002000",
+      "flags": ""
+    },
+    {
+      "name": "app",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x010000",
+      "size": "0x250000",
+      "flags": ""
+    },
+    {
+      "name": "flashApp",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x260000",
+      "size": "0x0A0000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0x300000",
+      "size": "0x100000",
+      "flags": ""
+    }
+  ],
+  "architecture": "esp32-s3",
+  "displayName": "thinknode_g3",
+  "activelySupported": false
+}

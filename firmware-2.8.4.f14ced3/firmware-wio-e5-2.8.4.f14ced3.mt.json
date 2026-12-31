@@ -1,0 +1,32 @@
+{
+  "version": "2.8.4.f14ced3",
+  "build_epoch": 1798675200,
+  "platformioTarget": "wio-e5",
+  "mcu": "stm32wle5jc",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-wio-e5-2.8.4.f14ced3.elf",
+      "md5": "9767e4a67889ccc6d5b368103f64d778",
+      "bytes": 10026780
+    },
+    {
+      "name": "firmware-wio-e5-2.8.4.f14ced3.bin",
+      "md5": "f223651de5b14c753fbd46c6adc67221",
+      "bytes": 246204,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-wio-e5-2.8.4.f14ced3.hex",
+      "md5": "be33ee6068a0d8360fbf2f53ba5018ec",
+      "bytes": 692569
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 26608,
+  "flash_bytes": 246192,
+  "architecture": "stm32",
+  "displayName": "wio-e5",
+  "activelySupported": false
+}

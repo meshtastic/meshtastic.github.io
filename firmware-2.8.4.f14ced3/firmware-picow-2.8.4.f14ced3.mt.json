@@ -1,0 +1,43 @@
+{
+  "version": "2.8.4.f14ced3",
+  "build_epoch": 1798675200,
+  "platformioTarget": "picow",
+  "mcu": "rp2040",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-picow-2.8.4.f14ced3.elf",
+      "md5": "fd46e7e9dc4298fc05eecf1c0214a646",
+      "bytes": 4503200
+    },
+    {
+      "name": "firmware-picow-2.8.4.f14ced3.bin",
+      "md5": "6aabea6498c6d73f10c2a1a1f890ed9b",
+      "bytes": 1254996,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-picow-2.8.4.f14ced3.uf2",
+      "md5": "b52fc2495bfaa0a6935c3b07734c3e38",
+      "bytes": 2510336
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 148844,
+  "flash_bytes": 1370116,
+  "hwModel": 47,
+  "hwModelSlug": "RPI_PICO",
+  "architecture": "rp2040",
+  "activelySupported": true,
+  "displayName": "Raspberry Pi Pico W",
+  "supportLevel": 3,
+  "images": [
+    "rpipicow.svg"
+  ],
+  "tags": [
+    "RPi",
+    "DIY"
+  ],
+  "requiresDfu": true
+}

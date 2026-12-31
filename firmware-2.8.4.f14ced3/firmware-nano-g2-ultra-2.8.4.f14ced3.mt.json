@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.f14ced3",
+  "build_epoch": 1798675200,
+  "platformioTarget": "nano-g2-ultra",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-nano-g2-ultra-2.8.4.f14ced3.elf",
+      "md5": "9405cdab526777216d6cd894f013a17e",
+      "bytes": 1206188
+    },
+    {
+      "name": "firmware-nano-g2-ultra-2.8.4.f14ced3.hex",
+      "md5": "49db79562cbdc7b453e94a20a76f0433",
+      "bytes": 2084876
+    },
+    {
+      "name": "firmware-nano-g2-ultra-2.8.4.f14ced3.uf2",
+      "md5": "8a608ede2fc1986e3f6bbdd7364b14c5",
+      "bytes": 1482752
+    },
+    {
+      "name": "firmware-nano-g2-ultra-2.8.4.f14ced3-ota.zip",
+      "md5": "7caff8d6a241f5abe7d5352a421f75ed",
+      "bytes": 742170
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 97136,
+  "flash_bytes": 741200,
+  "hwModel": 18,
+  "hwModelSlug": "NANO_G2_ULTRA",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "Nano G2 Ultra",
+  "supportLevel": 2,
+  "images": [
+    "nano-g2-ultra.svg"
+  ],
+  "tags": [
+    "B&Q"
+  ],
+  "requiresDfu": true
+}

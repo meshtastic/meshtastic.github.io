@@ -1,0 +1,47 @@
+{
+  "version": "2.8.4.f14ced3",
+  "build_epoch": 1798675200,
+  "platformioTarget": "rak4631_eth_gw",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-rak4631_eth_gw-2.8.4.f14ced3.elf",
+      "md5": "ef92eb8684883e1b056d73d34d28ebb6",
+      "bytes": 996296
+    },
+    {
+      "name": "firmware-rak4631_eth_gw-2.8.4.f14ced3.hex",
+      "md5": "74e3fd03d520813b0316dd108f37f589",
+      "bytes": 1682121
+    },
+    {
+      "name": "firmware-rak4631_eth_gw-2.8.4.f14ced3.uf2",
+      "md5": "a9f888c113dd691702a8e4fcd5bdfdbc",
+      "bytes": 1196032
+    },
+    {
+      "name": "firmware-rak4631_eth_gw-2.8.4.f14ced3-ota.zip",
+      "md5": "50c36511ea69605bd25aad84bc3616c9",
+      "bytes": 598985
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 89632,
+  "flash_bytes": 598008,
+  "hwModel": 9,
+  "hwModelSlug": "RAK4631",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "RAK WisBlock 4631",
+  "supportLevel": 1,
+  "images": [
+    "rak4631.svg",
+    "rak4631_case.svg"
+  ],
+  "tags": [
+    "RAK"
+  ],
+  "requiresDfu": true
+}

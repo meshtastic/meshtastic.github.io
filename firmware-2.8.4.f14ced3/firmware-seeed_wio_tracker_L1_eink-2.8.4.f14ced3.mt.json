@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.f14ced3",
+  "build_epoch": 1798675200,
+  "platformioTarget": "seeed_wio_tracker_L1_eink",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-seeed_wio_tracker_L1_eink-2.8.4.f14ced3.elf",
+      "md5": "44248e89c2b54ea57a8d3869da9045e4",
+      "bytes": 1226656
+    },
+    {
+      "name": "firmware-seeed_wio_tracker_L1_eink-2.8.4.f14ced3.hex",
+      "md5": "44d403927d5119df98f3cbdd60cdac3d",
+      "bytes": 2117501
+    },
+    {
+      "name": "firmware-seeed_wio_tracker_L1_eink-2.8.4.f14ced3.uf2",
+      "md5": "f720d95801a27eab7475753a8ffad4fa",
+      "bytes": 1505792
+    },
+    {
+      "name": "firmware-seeed_wio_tracker_L1_eink-2.8.4.f14ced3-ota.zip",
+      "md5": "7f9a104b170433b1bb3fbfca15ec9e28",
+      "bytes": 753843
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 97192,
+  "flash_bytes": 752800,
+  "hwModel": 100,
+  "hwModelSlug": "SEEED_WIO_TRACKER_L1_EINK",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "Seeed Wio Tracker L1 E-Ink",
+  "supportLevel": 1,
+  "images": [
+    "wio_tracker_l1_eink.svg"
+  ],
+  "tags": [
+    "Seeed"
+  ],
+  "requiresDfu": true
+}

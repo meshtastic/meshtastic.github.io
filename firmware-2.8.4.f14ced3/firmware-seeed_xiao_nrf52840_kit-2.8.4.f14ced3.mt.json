@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.f14ced3",
+  "build_epoch": 1798675200,
+  "platformioTarget": "seeed_xiao_nrf52840_kit",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-seeed_xiao_nrf52840_kit-2.8.4.f14ced3.elf",
+      "md5": "4367d5b14e4d2e0843aa4ccf548679fd",
+      "bytes": 1206136
+    },
+    {
+      "name": "firmware-seeed_xiao_nrf52840_kit-2.8.4.f14ced3.hex",
+      "md5": "7c5c54d2b043052df6d2ef1e7e219f25",
+      "bytes": 2082221
+    },
+    {
+      "name": "firmware-seeed_xiao_nrf52840_kit-2.8.4.f14ced3.uf2",
+      "md5": "08810251236e9d7d2fef5d508c6a50a3",
+      "bytes": 1480704
+    },
+    {
+      "name": "firmware-seeed_xiao_nrf52840_kit-2.8.4.f14ced3-ota.zip",
+      "md5": "7fc90e11a36d7c48a2ba2e861b044b41",
+      "bytes": 741287
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 97144,
+  "flash_bytes": 740256,
+  "hwModel": 88,
+  "hwModelSlug": "XIAO_NRF52_KIT",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "Seeed Xiao NRF52840 Kit",
+  "supportLevel": 1,
+  "images": [
+    "seeed_xiao_nrf52_kit.svg"
+  ],
+  "tags": [
+    "Seeed"
+  ],
+  "requiresDfu": true
+}
